@@ -8,6 +8,8 @@
 /Rochas.ImageGenerator/bin/Release
 /.vs/Rochas.ImageGenerator/v17
 /Rochas.ImageGenerator/bin/Debug
+/Rochas.ImageGenerator.Tests/bin
+/Rochas.ImageGenerator.Tests/obj
 /.vs
 /packages
 /Rochas.ImageFilter/bin/Release/netstandard2.0
