@@ -13,7 +13,7 @@
     <PackageLicenseFile>GNUv2_License.txt</PackageLicenseFile>
     <RepositoryUrl>https://github.com/rocha83/ImageGenerator</RepositoryUrl>
     <RepositoryType>Git</RepositoryType>
-    <PackageReleaseNotes>Added image opacity adjustment</PackageReleaseNotes>
+    <PackageReleaseNotes>v1.1.2 - Added image opacity adjustment.</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>
