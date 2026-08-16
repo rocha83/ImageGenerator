@@ -3,7 +3,7 @@
   <PropertyGroup>
     <TargetFramework>netstandard2.1</TargetFramework>
     <Nullable>enable</Nullable>
-    <Version>1.1.2</Version>
+    <Version>1.1.3</Version>
     <Copyright>Renato Rocha</Copyright>
     <PackageIcon>base64-icon.jpg</PackageIcon>
     <PackageTags>Image generator converter base64 binary jpeg png gif webp effects filters qrcode url disk file opengraph</PackageTags>
@@ -13,7 +13,7 @@
     <PackageLicenseFile>GNUv2_License.txt</PackageLicenseFile>
     <RepositoryUrl>https://github.com/rocha83/ImageGenerator</RepositoryUrl>
     <RepositoryType>Git</RepositoryType>
-    <PackageReleaseNotes>v1.1.2 - Added image opacity adjustment.</PackageReleaseNotes>
+    <PackageReleaseNotes>v1.1.3 - Package republished with updated metadata; no functional changes since v1.1.2. v1.1.2 - Added image opacity adjustment.</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>
